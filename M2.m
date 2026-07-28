@@ -9,3 +9,4 @@ f=contr*ss2;
 step(f);
 rlocus(f);
 bode(f);
+rlocus(f);
